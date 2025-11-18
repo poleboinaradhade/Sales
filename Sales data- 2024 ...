@@ -1,0 +1,17 @@
+// data/salesData.js
+const salesData = [
+  {
+    year: 2022,
+    sales: Array(12).fill(0).map(() => Math.floor(Math.random() * 1000)),
+  },
+  {
+    year: 2023,
+    sales: Array(12).fill(0).map(() => Math.floor(Math.random() * 1000)),
+  },
+  {
+    year: 2024,
+    sales: Array(12).fill(0).map(() => Math.floor(Math.random() * 1000)),
+  },
+];
+
+export default salesData;
